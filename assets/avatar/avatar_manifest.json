@@ -1,0 +1,25 @@
+{
+  "name": "LiveLoop Human Balaclava Host",
+  "version": "1.0.0",
+  "model": "liveloop-human-balaclava-v1.glb",
+  "source": "liveloop-human-balaclava-v1.blend",
+  "preview": "liveloop-human-balaclava-preview.png",
+  "reactions": {
+    "idle": "Idle",
+    "gift_low": "Acknowledge",
+    "gift_high": "SurpriseSubtle",
+    "damage": "DamageFlinch",
+    "victory": "CelebrateSubtle",
+    "focus": "Focus"
+  },
+  "reaction_previews": {
+    "idle": "reactions/avatar-idle.png",
+    "gift_low": "reactions/avatar-gift_low.png",
+    "gift_high": "reactions/avatar-gift_high.png",
+    "damage": "reactions/avatar-damage.png",
+    "victory": "reactions/avatar-victory.png",
+    "focus": "reactions/avatar-focus.png"
+  },
+  "design_reference": "liveloop-human-balaclava-concept-v1.png",
+  "license": "Original LiveLoop project asset"
+}
